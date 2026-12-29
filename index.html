@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Postres Milly | Inicio</title>
+
+    <!-- Bootstrap por CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+<header class="py-4 encabezado">
+    <div class="container d-flex align-items-center justify-content-center">
+
+        <img src="imagenes/logo.jpeg"
+             alt="Logo de Postres Milly"
+             class="logo">
+
+        <div class="text-center ms-3">
+            <h1>Postres Milly</h1>
+            <p>Te Ofrece: Dulces Momentos</p>
+        </div>
+
+    </div>
+</header>
+
+<!-- Menú de navegación Bootstrap -->
+<nav class="navbar navbar-expand-lg navbar-dark menu">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">Postres Milly</a>
+
+        <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#nosotros">Nosotros</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="productos.html">Productos</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="registro.html">Registro</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="multimedia/multimedia.html">Multimedia</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main class="container my-5">
+
+    <section class="text-center bienvenida">
+        <h2>Bienvenidos a Postres Milly</h2>
+        <p>
+            Descubre una gran variedad de postres preparados
+            con dedicación, calidad e ingredientes frescos.
+        </p>
+
+        <img src="imagenes/productos.jpeg"
+        alt="Variedad de postres Milly"
+        class="img-fluid rounded imagen-portada">
+
+        <br><br>
+
+        <a href="productos.html" class="btn boton-milly">
+            Conoce nuestros productos
+        </a>
+    </section>
+
+    <section id="nosotros" class="my-5">
+        <h2>¿Quiénes somos?</h2>
+        <p>
+            Postres Milly es un negocio dedicado a la elaboración
+            y venta de postres artesanales, con más de 15 años
+            ofreciendo productos para disfrutar en familia.
+            Nuestra prioridad es brindar calidad, sabor y
+            una atención amable a nuestros clientes.
+        </p>
+    </section>
+
+    <!-- Segundo componente Bootstrap: tarjetas -->
+    <section class="my-5">
+        <h2 class="text-center mb-4">Nuestros favoritos</h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="imagenes/manzana.jpeg"
+                    class="card-img-top" alt="Manzana cubierta">
+                    <div class="card-body">
+                        <h5 class="card-title">Manzanas cubiertas</h5>
+                        <p class="card-text">
+                            Deliciosas manzanas con chocolate o chamoy.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="imagenes/fruta.jpeg"
+                    class="card-img-top" alt="Fruta cubierta">
+                    <div class="card-body">
+                        <h5 class="card-title">Fruta cubierta</h5>
+                        <p class="card-text">
+                            Una combinación dulce y deliciosa.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="imagenes/yogurt.jpeg"
+                    class="card-img-top" alt="Yogurt con chocolate">
+                    <div class="card-body">
+                        <h5 class="card-title">Yogures</h5>
+                        <p class="card-text">
+                            Yogurt acompañado de chocolate y cereal.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+<!-- SECCIÓN DE REGISTRO -->
+<section class="text-center my-5">
+    <h2>¡Regístrate con nosotros!</h2>
+    <p>Conoce nuestras novedades y productos.</p>
+
+    <a href="registro.html" class="btn boton-milly">
+        Crear registro
+    </a>
+</section>
+
+
+<!-- AUDIO DE PRESENTACIÓN -->
+<section class="text-center my-5">
+
+    <h2 class="mb-3">Audio de presentación</h2>
+
+    <p>
+        Escucha nuestra promoción y conoce
+        los deliciosos productos de Postres Milly.
+    </p>
+
+    <audio controls>
+        <source src="multimedia/Promoción%20Milly.mp3"
+                type="audio/mpeg">
+
+        Tu navegador no admite la reproducción de audio.
+    </audio>
+
+</section>
+
+
+<!-- VIDEO DE POSTRES MILLY -->
+<section class="text-center my-5">
+    <h2 class="mb-3">Video de Postres Milly</h2>
+
+    <p>¡Disfruta de nuestros deliciosos postres!</p>
+
+    <div style="
+        position: relative;
+        width: 100%;
+        max-width: 800px;
+        aspect-ratio: 16 / 9;
+        margin: 20px auto;
+        overflow: hidden;
+        border-radius: 12px;">
+
+        <iframe
+            src="https://www.canva.com/design/DAHfDA2rF4k/eeQWTVwcRNJAYo_PvgoiIQ/watch?embed"
+            style="
+                position: absolute;
+                width: 100%;
+                height: 100%;
+                top: 0;
+                left: 0;
+                border: none;"
+            allowfullscreen>
+        </iframe>
+
+    </div>
+</section>
+
+
+<!-- RED SOCIAL -->
+<p class="text-center">
+    Visita también nuestra
+    <a href="https://www.facebook.com/"
+       target="_blank"
+       rel="noopener">
+        red social de Facebook
+    </a>
+</p>
+
+    <p>
+        Visita también nuestra
+        <a href="https://www.facebook.com/"
+        target="_blank">red social de Facebook</a>.
+    </p>
+
+</main>
+
+<footer class="text-center p-4 pie">
+    <p>© 2026 Postres Milly. Todos los derechos reservados.</p>
+    <p>El sabor que endulza tus momentos.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
