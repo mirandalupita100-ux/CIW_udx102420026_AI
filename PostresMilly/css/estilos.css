@@ -1,0 +1,84 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8fa;
+    color: #543b43;
+    margin: 0;
+}
+
+.encabezado {
+    background-color: #f6d5e1;
+    color: #713b52;
+}
+
+.menu {
+    background-color: #9b536e;
+}
+
+.menu a {
+    color: white;
+}
+
+.menu a:hover {
+    color: #ffe3ed;
+}
+
+.bienvenida h2,
+h2 {
+    color: #9b536e;
+}
+
+.imagen-portada {
+    width: 75%;
+    max-height: 400px;
+    object-fit: cover;
+}
+
+.boton-milly {
+    background-color: #a95775;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+}
+
+.boton-milly:hover {
+    background-color: #77384f;
+    color: white;
+}
+
+.card {
+    border-color: #edc3d2;
+}
+
+.card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.formulario {
+    max-width: 550px;
+    margin: auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #e8cbd5;
+}
+
+.multimedia-img {
+    max-width: 650px;
+    display: block;
+}
+
+.pie {
+    background-color: #f6d5e1;
+    color: #713b52;
+}
+
+section {
+    margin-bottom: 35px;
+}
+.logo {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+}
